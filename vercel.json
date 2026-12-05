@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/frota_filho_final%20%2829%29.html"
+    }
+  ]
+}
