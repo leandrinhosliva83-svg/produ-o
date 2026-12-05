@@ -1,0 +1,4 @@
+Studio Aline Sena V9 — protótipo Web Push
+Node.js 20+: npm install; configure ADMIN_PIN e execute npm start.
+No Render: build npm install, start npm start, ADMIN_PIN secreto. Configure disco persistente e DATA_FILE apontando para ele. Use serviço sempre ativo para lembretes. HTTPS obrigatório fora de localhost. No iPhone instale na tela inicial antes de ativar Push. Ative alertas antes de agendar. Sirene de teste funciona com app aberto; som em segundo plano depende do sistema.
+A agenda, catálogo e horários continuam locais por navegador; não há sincronização ou autenticação completa da agenda. Não usar em produção com clientes reais antes de implementar esses controles. Lembretes novos são enviados ao servidor; registros antigos não são migrados. Fuso fixo Brasil UTC-3. Web Push padrão VAPID, sem Firebase. Testes de entrega ainda necessários.
